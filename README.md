@@ -1,2 +1,2 @@
 # MyGitHub
-My Git Hub class 
+My First Git Hub class demo
